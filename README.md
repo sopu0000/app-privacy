@@ -36,4 +36,4 @@ portals upbhulekh.gov.in, upbhunaksha.gov.in, ekhasra.up.gov.in and igrsup.gov.i
 
 The page is generated from the app's source (`scripts/make-privacy-html.js`); edit it there, not here.
 
-Contact: pmanthan206@gmail.com
+Contact: swapnilagrawal0000@gmail.com
