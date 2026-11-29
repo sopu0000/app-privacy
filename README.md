@@ -8,10 +8,11 @@ The repository was named `mp-bhulekh-privacy` until 2026-11-13. GitHub Pages doe
 
 ---
 
-## MP Bhulekh – Land Records
+## MP Khasra Khatauni, Bhu Naksha
 
-The folder [`mp-bhulekh/`](mp-bhulekh/) hosts the privacy policy for the **MP Bhulekh – Land Records** Android app
-(`com.mpbhulekh.app`).
+The folder [`mp-bhulekh/`](mp-bhulekh/) hosts the privacy policy for the **MP Khasra Khatauni, Bhu Naksha** Android app
+(`com.mpbhulekh.app`). The page is a copy of `store-assets/privacy-policy/index.html` in the app's repository;
+edit it there first, then copy it here.
 
 Live page: https://sopu0000.github.io/app-privacy/mp-bhulekh/
 
