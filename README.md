@@ -41,9 +41,9 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
-## Bihar Land Records
+## Bihar Bhulekh
 
-The folder [`bihar-bhulekh/`](bihar-bhulekh/) hosts the privacy policy for the **Bihar Land Records** Android app
+The folder [`bihar-bhulekh/`](bihar-bhulekh/) hosts the privacy policy for the **Bihar Bhulekh** Android app (Play title “Bihar Bhulekh: Bhumi Jamabandi”)
 (`com.biharbhulekh.app`), English with a Hindi summary.
 
 Live page: https://sopu0000.github.io/app-privacy/bihar-bhulekh/
