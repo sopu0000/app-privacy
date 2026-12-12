@@ -38,3 +38,30 @@ portals upbhulekh.gov.in, upbhunaksha.gov.in, ekhasra.up.gov.in and igrsup.gov.i
 The page is generated from the app's source (`scripts/make-privacy-html.js`); edit it there, not here.
 
 Contact: swapnilagrawal0000@gmail.com
+
+---
+
+## Bihar Land Records
+
+The folder [`bihar-bhulekh/`](bihar-bhulekh/) hosts the privacy policy for the **Bihar Land Records** Android app
+(`com.biharbhulekh.app`), English with a Hindi summary.
+
+Live page: https://sopu0000.github.io/app-privacy/bihar-bhulekh/
+
+This is an independent app. It is **not** made by, endorsed by or connected to the Government of Bihar, its
+Revenue and Land Reforms Department or NIC. Land records shown in the app come from the public portals
+biharbhumi.bihar.gov.in, emutation.bihar.gov.in, bhunaksha.bihar.gov.in, bhulagan.bihar.gov.in and land.bihar.gov.in.
+
+Contact: swapnilagrawal0000@gmail.com
+
+---
+
+## app-ads.txt
+
+AdMob reads `app-ads.txt` from the **root** of the developer website's domain, so it is not in this repository: it is
+served at https://sopu0000.github.io/app-ads.txt (repository `sopu0000.github.io`). One line covers all apps on the
+AdMob account `pub-4064204772508926`:
+
+    google.com, pub-4064204772508926, DIRECT, f08c47fec0942fa0
+
+In each Play listing, set **Website** to `https://sopu0000.github.io` (or a page under it) so AdMob finds that file.
