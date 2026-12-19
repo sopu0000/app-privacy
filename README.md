@@ -67,8 +67,8 @@ Live page: https://sopu0000.github.io/app-privacy/wb-bhulekh/ · account and dat
 
 This is an independent app. It is **not** made by, endorsed by or connected to the Government of West Bengal, its
 Land & Land Reforms and Refugee Relief & Rehabilitation Department or NIC. Land records shown in the app come from the
-public portal banglarbhumi.gov.in. The app can sign users in to their own Citizen accounts on that portal but does not create
-accounts; those accounts are held by the portal, not by the app.
+public portal banglarbhumi.gov.in. The app can sign users in to (and create) their own Citizen accounts on that portal;
+those accounts are held by the portal, not by the app.
 
 Contact: swapnilagrawal0000@gmail.com
 
