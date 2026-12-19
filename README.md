@@ -56,6 +56,24 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
+## WB Khatian
+
+The folder [`wb-bhulekh/`](wb-bhulekh/) hosts the privacy policy for the **WB Khatian** Android app
+(`com.wbbhulekh.app`), English with a Bengali summary. The page is a copy of `store-assets/privacy-policy/index.html`
+in the app's repository; edit it there first, then copy it here.
+
+Live page: https://sopu0000.github.io/app-privacy/wb-bhulekh/ · account and data deletion (for the Play Console
+"Delete account URL"): https://sopu0000.github.io/app-privacy/wb-bhulekh/#delete-account
+
+This is an independent app. It is **not** made by, endorsed by or connected to the Government of West Bengal, its
+Land & Land Reforms and Refugee Relief & Rehabilitation Department or NIC. Land records shown in the app come from the
+public portal banglarbhumi.gov.in. The app can sign users in to (and create) their own Citizen accounts on that portal;
+those accounts are held by the portal, not by the app.
+
+Contact: swapnilagrawal0000@gmail.com
+
+---
+
 ## app-ads.txt
 
 AdMob reads `app-ads.txt` from the **root** of the developer website's domain, so it is not in this repository: it is
