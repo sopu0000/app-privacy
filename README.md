@@ -74,6 +74,22 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
+## Jhar Zameen
+
+The folder [`jharkhand-bhulekh/`](jharkhand-bhulekh/) hosts the privacy policy for the **Jhar Zameen** (झार जमीन) Android app
+(`com.jharzameen.app`), English with a Hindi summary.
+
+Live page: https://sopu0000.github.io/app-privacy/jharkhand-bhulekh/
+
+This is an independent app. It is **not** made by, endorsed by or connected to the Government of Jharkhand, its
+Revenue, Registration and Land Reforms Department or NIC. Land records come from the public portals
+jharbhoomi.jharkhand.gov.in (opened in the phone's browser) and jharbhunaksha.jharkhand.gov.in (maps and plot reports).
+The app uses location only for its one-time "Find my plot (GPS)" and never stores it.
+
+Contact: swapnilagrawal0000@gmail.com
+
+---
+
 ## app-ads.txt
 
 AdMob reads `app-ads.txt` from the **root** of the developer website's domain, so it is not in this repository: it is
