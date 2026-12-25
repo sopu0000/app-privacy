@@ -90,6 +90,24 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
+## Raj Bhulekh
+
+The folder [`raj-bhulekh/`](raj-bhulekh/) hosts the privacy policy for the **Raj Bhulekh** (राज भूलेख) Android app
+(`app.rajbhulekh.mobile`), Hindi with English.
+
+Live page: https://sopu0000.github.io/app-privacy/raj-bhulekh/
+
+This is an independent app. It is **not** made by, endorsed by or connected to the Government of Rajasthan, the
+Board of Revenue Rajasthan or NIC. Land records come from the public portal apnakhata.rajasthan.gov.in; additional
+official portals (bhunaksha.rajasthan.gov.in, webgirdawari.rajasthan.gov.in, edharti.rajasthan.gov.in) open in the
+phone's browser.
+
+The page is generated from the app's source (`scripts/make-privacy-html.js`); edit it there, not here.
+
+Contact: swapnilagrawal0000@gmail.com
+
+---
+
 ## app-ads.txt
 
 AdMob reads `app-ads.txt` from the **root** of the developer website's domain, so it is not in this repository: it is
