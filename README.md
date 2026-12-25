@@ -98,9 +98,9 @@ The folder [`raj-bhulekh/`](raj-bhulekh/) hosts the privacy policy for the **Raj
 Live page: https://sopu0000.github.io/app-privacy/raj-bhulekh/
 
 This is an independent app. It is **not** made by, endorsed by or connected to the Government of Rajasthan, the
-Board of Revenue Rajasthan or NIC. Land records come from the public portal apnakhata.rajasthan.gov.in; additional
-official portals (bhunaksha.rajasthan.gov.in, webgirdawari.rajasthan.gov.in, edharti.rajasthan.gov.in) open in the
-phone's browser.
+Board of Revenue Rajasthan or NIC. Land records come from the public portals apnakhata.rajasthan.gov.in and
+bhunaksha.rajasthan.gov.in (maps and plot details); additional official portals (webgirdawari.rajasthan.gov.in,
+edharti.rajasthan.gov.in) open in the phone's browser.
 
 The page is generated from the app's source (`scripts/make-privacy-html.js`); edit it there, not here.
 
