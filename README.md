@@ -99,7 +99,8 @@ Live page: https://sopu0000.github.io/app-privacy/raj-bhulekh/
 
 This is an independent app. It is **not** made by, endorsed by or connected to the Government of Rajasthan, the
 Board of Revenue Rajasthan or NIC. Land records come from the public portals apnakhata.rajasthan.gov.in and
-bhunaksha.rajasthan.gov.in (maps, plot details, and PDF copies).
+bhunaksha.rajasthan.gov.in (maps, plot details, and PDF copies). Its optional standalone field measurement map loads
+satellite/street tiles from Esri and OpenStreetMap and uses foreground-only GPS on request without storing location.
 
 The page is generated from the app's source (`scripts/make-privacy-html.js`); edit it there, not here.
 
