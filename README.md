@@ -90,17 +90,16 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
-## Raj Bhulekh
+## Raj Jamabandi
 
-The folder [`raj-bhulekh/`](raj-bhulekh/) hosts the privacy policy for the **Raj Bhulekh** (राज भूलेख) Android app
+The folder [`raj-bhulekh/`](raj-bhulekh/) hosts the privacy policy for the **Raj Jamabandi** (राज जमाबंदी) Android app
 (`app.rajbhulekh.mobile`), Hindi with English.
 
 Live page: https://sopu0000.github.io/app-privacy/raj-bhulekh/
 
 This is an independent app. It is **not** made by, endorsed by or connected to the Government of Rajasthan, the
 Board of Revenue Rajasthan or NIC. Land records come from the public portals apnakhata.rajasthan.gov.in and
-bhunaksha.rajasthan.gov.in (maps and plot details); additional official portals (webgirdawari.rajasthan.gov.in,
-edharti.rajasthan.gov.in) open in the phone's browser.
+bhunaksha.rajasthan.gov.in (maps, plot details, and PDF copies).
 
 The page is generated from the app's source (`scripts/make-privacy-html.js`); edit it there, not here.
 
