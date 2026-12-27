@@ -74,10 +74,10 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
-## Jhar Zameen
+## Jhar Khatiyan
 
-The folder [`jharkhand-bhulekh/`](jharkhand-bhulekh/) hosts the privacy policy for the **Jhar Zameen** (झार जमीन) Android app
-(`com.jharzameen.app`), English with a Hindi summary.
+The folder [`jharkhand-bhulekh/`](jharkhand-bhulekh/) hosts the privacy policy for the **Jhar Khatiyan** (झार खतियान) Android app
+(`com.jharkhatiyan.app`), English with a Hindi summary.
 
 Live page: https://sopu0000.github.io/app-privacy/jharkhand-bhulekh/
 
