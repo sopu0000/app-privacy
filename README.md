@@ -83,8 +83,9 @@ Live page: https://sopu0000.github.io/app-privacy/jharkhand-bhulekh/
 
 This is an independent app. It is **not** made by, endorsed by or connected to the Government of Jharkhand, its
 Revenue, Registration and Land Reforms Department or NIC. Land records come from the public portals
-jharbhoomi.jharkhand.gov.in (opened in the phone's browser) and jharbhunaksha.jharkhand.gov.in (maps and plot reports).
-The app uses location only for its one-time "Find my plot (GPS)" and never stores it.
+jharbhoomi, jharbhunaksha, jharbhulagan and erevenuecourt (all jharkhand.gov.in), jharnibandhan.gov.in and
+enibandhan.jharkhand.gov.in, which the app searches directly from the phone. It never saves a searched name or the
+records it shows, and uses location only for its one-time "Which plot am I on?", which it never stores.
 
 Contact: swapnilagrawal0000@gmail.com
 
