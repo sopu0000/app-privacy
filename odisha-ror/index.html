@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Privacy policy for the Odisha RoR (ଓଡ଼ିଶା RoR) Android app.">
+<meta name="color-scheme" content="light dark">
+<title>Odisha RoR – Privacy Policy</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  /* Layout: one readable column, a brand header, a callout for the "not a government app" notice,
+     an Odia summary box, then numbered sections (the order is the document's own).
+     Fonts come from the reader's own device, so opening this page contacts no font service. */
+  :root {
+    --bg: #FBF8F3;
+    --surface: #EDF3F2;
+    --fg: #16211F;
+    --muted: #4C5B59;
+    --line: #D9DFDA;
+    --accent: #0B5D63;
+    --ochre: #C96F1A;
+    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Oriya", "Nirmala UI", sans-serif;
+    --font-or: "Noto Sans Oriya", "Noto Sans Odia", "Nirmala UI", "Kalinga", "Oriya Sangam MN", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1716; --surface: #182423; --fg: #E9F0EE; --muted: #A9B8B5; --line: #2B3A38;
+      --accent: #74C5C9; --ochre: #EBA35C; color-scheme: dark;
+    }
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 40px 64px;
+  }
+  .page { max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
+  header { display: flex; gap: 16px; align-items: center; }
+  header svg { flex-shrink: 0; }
+  .eyebrow { font-size: 0.95rem; font-weight: 700; color: var(--accent); margin: 0; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.2rem); line-height: 1.2; margin: 2px 0 0; text-wrap: balance; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 6px 0 0; }
+  h2 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 8px; text-wrap: balance; }
+  p, ul, ol { margin: 0 0 12px; }
+  ul, ol { padding-left: 1.25rem; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  section { min-width: 0; }
+  .notice { border: 1px solid var(--accent); border-radius: 10px; padding: 16px 18px; }
+  .notice p:last-child { margin-bottom: 0; }
+  .odia { background: var(--surface); border-radius: 10px; padding: 18px 20px; font-family: var(--font-or); line-height: 1.85; }
+  .odia ul { margin-bottom: 0; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--surface); font-weight: 600; }
+  code { font-size: 0.88em; background: var(--surface); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .contact { border-top: 1px solid var(--line); padding-top: 24px; }
+  footer { color: var(--muted); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <svg width="56" height="56" viewBox="0 0 512 512" aria-hidden="true">
+      <circle cx="256" cy="256" r="240" fill="var(--surface)"></circle>
+      <circle cx="256" cy="256" r="214" fill="none" stroke="var(--accent)" stroke-width="16"></circle>
+      <path d="M 150 170 L 300 146 L 366 230 L 346 352 L 190 368 Z" fill="none" stroke="var(--accent)" stroke-width="16" stroke-linejoin="round"></path>
+      <path d="M 170 268 L 356 292 M 262 152 L 250 278" stroke="var(--accent)" stroke-width="12" stroke-linecap="round"></path>
+      <path d="M 262 152 L 300 146 L 366 230 L 356 292 L 250 278 Z" fill="var(--ochre)" opacity="0.8"></path>
+    </svg>
+    <div>
+      <p class="eyebrow">Odisha RoR (ଓଡ଼ିଶା RoR)</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective 2 January 2027 · Android app <code>com.odisharor.app</code></p>
+    </div>
+  </header>
+
+  <div class="notice">
+    <p><strong>This is not a government app.</strong> Odisha RoR, listed on Google Play as “Odisha Bhulekh: RoR &amp; Naksha”, is an independent app. It is not made by, endorsed by or connected to the Government of Odisha, its Revenue and Disaster Management Department, or the National Informatics Centre (NIC). The land records it shows come from the public portals <a href="https://bhulekh.ori.nic.in/" rel="noopener">bhulekh.ori.nic.in</a> and <a href="https://bhunakshaodisha.nic.in/" rel="noopener">bhunakshaodisha.nic.in</a>.</p>
+  </div>
+
+  <section class="odia" lang="or">
+    <h2>ସାରାଂଶ (ଓଡ଼ିଆରେ)</h2>
+    <ul>
+      <li>ଏହା ଏକ ସ୍ୱାଧୀନ ଆପ୍, ସରକାରୀ ଆପ୍ ନୁହେଁ। ଓଡ଼ିଶା ସରକାର କିମ୍ବା NIC ସହ ଏହାର କୌଣସି ସମ୍ବନ୍ଧ ନାହିଁ।</li>
+      <li>ଆପଣ ଯାହା ଖୋଜନ୍ତି (ଜିଲ୍ଲା, ତହସିଲ, ମୌଜା, ଖାତା ନମ୍ବର, ପ୍ଲଟ ନମ୍ବର କିମ୍ବା UPID), ତାହା ଆପଣଙ୍କ ଫୋନ୍‌ରୁ ସିଧା bhulekh.ori.nic.in ଓ bhunakshaodisha.nic.in ର ସର୍ଭରକୁ ଯାଏ। ଡେଭଲପରଙ୍କ ନିଜର କୌଣସି ସର୍ଭର ନାହିଁ, ତେଣୁ ଡେଭଲପର ଏହା ଦେଖନ୍ତି ନାହିଁ।</li>
+      <li>ଆପ୍‌ରେ ବିଜ୍ଞାପନ ନାହିଁ, ଆପଣଙ୍କ ବ୍ୟବହାର ଉପରେ ନଜର ରଖାଯାଏ ନାହିଁ, ଲଗଇନ୍ ଦରକାର ନାହିଁ। ଆପ୍ ଆପଣଙ୍କ ଲୋକେସନ୍ ମାଗେ ନାହିଁ।</li>
+      <li>ଆପଣଙ୍କ ଫୋନ୍‌ରେ ଭାଷା, ସ୍ଥାନର ନାମ ଏବଂ ସଂରକ୍ଷିତ ଓ ସାମ୍ପ୍ରତିକ ଖାତା ଓ ପ୍ଲଟ ନମ୍ବର ରହେ। ଜିଲ୍ଲା, ତହସିଲ ଓ ଗ୍ରାମ ତାଲିକା ସାତ ଦିନ ପର୍ଯ୍ୟନ୍ତ ବ୍ୟବହାର ହୁଏ। ନକ୍ସା ଛବିର କପି ଆପ୍‌ର ଅସ୍ଥାୟୀ ସ୍ଥାନରେ ରହିପାରେ।</li>
+      <li>ପ୍ରଜା କିମ୍ବା ଜମି ମାଲିକଙ୍କ ନାମ ଆପ୍‌ର ସଂରକ୍ଷିତ ତାଲିକାରେ କେବେ ରହେ ନାହିଁ।</li>
+      <li>PDF ଆପ୍‌ର ଅସ୍ଥାୟୀ ସ୍ଥାନରେ ତିଆରି ହୁଏ। ଆପଣ “ପଠାନ୍ତୁ” କିମ୍ବା “ଫୋନ୍‌ରେ ରଖନ୍ତୁ” ଦବାଇଲେ ହିଁ ତାହା ଅନ୍ୟ ସ୍ଥାନକୁ ଯାଏ। ଖତିୟାନ PDF ରେ ଜମି ମାଲିକଙ୍କ ନାମ ଥାଏ, ତେଣୁ କାହାକୁ ପଠାଉଛନ୍ତି ଧ୍ୟାନ ଦିଅନ୍ତୁ।</li>
+      <li>ସଂରକ୍ଷିତ ଜମି ଓ ସ୍ଥାନ ତାଲିକା ଆପ୍‌ର ସେଟିଂସ୍‌ରୁ ସଫା କରିପାରିବେ। ସବୁକିଛି ହଟାଇବାକୁ ଆପ୍ ଅନଇନଷ୍ଟଲ୍ କରନ୍ତୁ।</li>
+      <li>ପ୍ରଶ୍ନ ଥିଲେ Google Play ରେ ଏହି ଆପ୍‌ର ପୃଷ୍ଠାରେ ଥିବା ଡେଭଲପର ଯୋଗାଯୋଗ ବ୍ୟବହାର କରନ୍ତୁ।</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>1. In short</h2>
+    <ul>
+      <li>The developer runs no server. What you look up goes from your phone straight to the government portals. The developer never receives it.</li>
+      <li>The app has no ads, no analytics or tracking, and no account or login.</li>
+      <li>The app does not ask for your location, contacts, photos, camera, microphone, SMS or phone calls.</li>
+      <li>Your saved land and recent searches stay on your phone. They hold place names and khata or plot numbers, never the names of tenants or landowners.</li>
+      <li>You can clear your saved land, recent land and place lists in the app’s Settings. Clearing the app’s data in Android, or removing the app, deletes everything.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. What you look up, and where it goes</h2>
+    <p>To show a record or a map, the app sends what you chose over a secure (HTTPS) connection, directly from your phone to one of these government servers:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Server</th><th>What the app sends</th><th>What it is for</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><code>bhulekh.ori.nic.in</code></td>
+            <td>District, tahasil and village; the khata number; or a plot’s UPID</td>
+            <td>Khatiyans (RoR), the village’s lists of khatas, plots and tenants, and UPID search</td>
+          </tr>
+          <tr>
+            <td><code>bhunakshaodisha.nic.in</code> and its map servers <code>app1</code> to <code>app4bhunakshaodisha.nic.in</code></td>
+            <td>District, tahasil, RI circle, village and map sheet; the plot number; the point you tap on the map; the part of the map on your screen</td>
+            <td>Village maps, plot details and the map report PDF</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>If you search by tenant name, the app downloads the village’s tenant list from Bhulekh, and your phone looks for the name in it. The name you type is not sent to the portal or to anyone else.</p>
+    <p>Like any website you visit, these servers can see your phone’s IP address, the time of the request and the name of the app. The Bhulekh portal also gives the app a session cookie, as it does to a browser, so that it can follow one search from step to step. These servers belong to the government, and their own terms and privacy practices apply to what they receive.</p>
+  </section>
+
+  <section>
+    <h2>3. The records the app shows</h2>
+    <p>Khatiyans are public records. They can contain the names of tenants and landowners, their fathers’ or husbands’ names, caste and place of residence, because the Bhulekh portal publishes them. The app shows a record when you ask for it and keeps it in memory only while it is in use. The developer does not collect these records or build a database from them, and cannot change them. Please use them lawfully and respect the privacy of the people named in them.</p>
+  </section>
+
+  <section>
+    <h2>4. What is kept on your phone</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>What</th><th>How long</th></tr></thead>
+        <tbody>
+          <tr><td>The language you chose</td><td>Until you clear the app’s data or remove the app</td></tr>
+          <tr><td>Land you saved: place names and codes, khata or plot number, and the date you saved it</td><td>Until you remove it</td></tr>
+          <tr><td>Recent land: the same details for the last 20 khatas or plots you opened</td><td>Until you clear it, or newer ones replace it</td></tr>
+          <tr><td>Lists of districts, tahasils, RI circles, villages and map sheets</td><td>Used for 7 days, then downloaded again. You can clear them at any time</td></tr>
+          <tr><td>Copies of village map pictures, in the app’s cache</td><td>Until Android clears the cache, or you do. They show plot lines and numbers, not names</td></tr>
+          <tr><td>The portal’s session cookie</td><td>Until the portal replaces it, or you clear the app’s data. It holds a session number, not your details</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The names of tenants and landowners are <strong>never</strong> written to these lists. The app has switched off Android’s app backup, so this data is not copied to a cloud backup of the app.</p>
+  </section>
+
+  <section>
+    <h2>5. PDFs</h2>
+    <p>The khatiyan PDF is made on your phone from the record on your screen. In some villages Bhulekh gives the khatiyan only as a PDF; the app then downloads that PDF. The map report PDF is made by the BhuNaksha server and downloaded. Both can contain landowners’ names.</p>
+    <ul>
+      <li>A PDF is kept in the app’s private cache, never more than one at a time. It is deleted when you close it. If you shared it, it is deleted when the next PDF is made or when the app next starts, so that the app you shared it with has time to read it.</li>
+      <li>A PDF leaves the app only when you tap <strong>Share</strong> and choose where to send it, or tap <strong>Save to phone</strong> (Android 10 and newer), which puts a copy in the <code>Download/Odisha RoR</code> folder.</li>
+      <li>The app cannot delete copies that you saved or sent. Delete those yourself.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. How to delete everything</h2>
+    <ul>
+      <li><strong>One saved item:</strong> open Saved land and remove it.</li>
+      <li><strong>All saved and recent land:</strong> Settings → “Clear saved and recent land”.</li>
+      <li><strong>Place lists:</strong> Settings → “Clear stored place lists”.</li>
+      <li><strong>Everything at once:</strong> in Android’s own settings, open the app’s storage page and clear its data, or uninstall the app.</li>
+      <li><strong>PDFs you saved:</strong> delete them from the <code>Download/Odisha RoR</code> folder.</li>
+    </ul>
+    <p>The developer holds none of your data, so there is nothing to ask the developer to delete.</p>
+  </section>
+
+  <section>
+    <h2>7. Sharing and selling</h2>
+    <p>The developer does not sell, rent or share your data, because the developer does not receive it. The app contains no advertising, analytics or social-media software. Google Play itself may show the developer general figures, such as the number of installs, and crash reports from phones whose owners agreed to share them with Google. Google’s own privacy policy covers that.</p>
+  </section>
+
+  <section>
+    <h2>8. Other websites</h2>
+    <p>Some buttons open a website in your browser: Bhulekh, BhuNaksha, e-Pauti, Online Revenue Services, the revenue courts (RCCMS), IGR Odisha, SHCIL e-Stamp, ORSAC’s Odisha 4K Geo, and this page. Anything you type or pay there goes to that website under its own policy. The app does not see it.</p>
+  </section>
+
+  <section>
+    <h2>9. Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Internet, and network state</td><td>To load records, maps and PDFs from the government servers</td></tr>
+          <tr><td>Keep the phone awake; download without a notification</td><td>Added by the file library that handles PDFs. The app does not run in the background</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Android does not ask you to approve any of these, because none of them opens your personal data. The app does not ask for location or storage permission.</p>
+  </section>
+
+  <section>
+    <h2>10. Children</h2>
+    <p>The app is for adults who deal with land records. It is not made for children, and the developer does not knowingly collect anything from anyone, children included.</p>
+  </section>
+
+  <section>
+    <h2>11. Changes</h2>
+    <p>If the app starts to handle data differently, for example if ads are added, this page and its date will be updated before or together with that version of the app.</p>
+  </section>
+
+  <section class="contact">
+    <h2>12. Contact</h2>
+    <p>For questions about this policy, use the developer contact on this app’s Google Play page.</p>
+    <p>For mistakes in a land record itself, contact your Tahasil office, because the developer cannot change government records.</p>
+  </section>
+
+  <footer>Odisha RoR · Privacy Policy · Effective 2 January 2027</footer>
+</div>
+</body>
+</html>

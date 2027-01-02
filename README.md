@@ -109,6 +109,22 @@ Contact: swapnilagrawal0000@gmail.com
 
 ---
 
+## Odisha RoR
+
+The folder [`odisha-ror/`](odisha-ror/) hosts the privacy policy for the **Odisha RoR** (ଓଡ଼ିଶା RoR) Android app
+(`com.odisharor.app`), English with an Odia summary. The page is a copy of `store-assets/privacy-policy/index.html`
+in the app's repository; edit it there first, then copy it here.
+
+Live page: https://sopu0000.github.io/app-privacy/odisha-ror/
+
+This is an independent app. It is **not** made by, endorsed by or connected to the Government of Odisha, its Revenue
+and Disaster Management Department or NIC. Land records come from the public portals bhulekh.ori.nic.in and
+bhunakshaodisha.nic.in.
+
+Contact: the developer contact on the app's Google Play page.
+
+---
+
 ## app-ads.txt
 
 AdMob reads `app-ads.txt` from the **root** of the developer website's domain, so it is not in this repository: it is
