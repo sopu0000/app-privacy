@@ -125,6 +125,22 @@ Contact: the developer contact on the app's Google Play page.
 
 ---
 
+## Gujarat Bhulekh
+
+The folder [`gujarat-bhulekh/`](gujarat-bhulekh/) hosts the privacy policy for the **Gujarat Bhulekh** (ગુજરાત ભૂલેખ) Android
+app (`com.gujaratbhulekh.app`), English with a Gujarati summary. The page is a copy of
+`store-assets/privacy-policy/index.html` in the app's repository; edit it there first, then copy it here.
+
+Live page: https://sopu0000.github.io/app-privacy/gujarat-bhulekh/
+
+This is an independent app. It is **not** made by, endorsed by or connected to the Government of Gujarat or its Revenue
+Department. Land records, revenue cases and jantri rates come from the public portals anyror.gujarat.gov.in,
+e-milkat.gujarat.gov.in, ircms.gujarat.gov.in and garvi.gujarat.gov.in.
+
+Contact: the developer contact on the app's Google Play page.
+
+---
+
 ## app-ads.txt
 
 AdMob reads `app-ads.txt` from the **root** of the developer website's domain, so it is not in this repository: it is

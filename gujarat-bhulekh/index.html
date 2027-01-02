@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Privacy policy for the Gujarat Bhulekh (ગુજરાત ભૂલેખ) Android app.">
+<meta name="color-scheme" content="light dark">
+<title>Gujarat Bhulekh – Privacy Policy</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  /* Layout: one readable column, a brand header, a callout for the "not a government app" notice,
+     a Gujarati summary box, then numbered sections (the order is the document's own).
+     Fonts come from the reader's own device, so opening this page contacts no font service. */
+  :root {
+    --bg: #FAF6EE;
+    --surface: #F1EADC;
+    --fg: #16211F;
+    --muted: #4C5B59;
+    --line: #D9DFDA;
+    --accent: #0F4C5C;
+    --clay: #C2591A;
+    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Gujarati", "Nirmala UI", sans-serif;
+    --font-gu: "Noto Sans Gujarati", "Nirmala UI", "Shruti", "Gujarati Sangam MN", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1716; --surface: #182423; --fg: #E9F0EE; --muted: #A9B8B5; --line: #2B3A38;
+      --accent: #7FC4D6; --clay: #EE9A62; color-scheme: dark;
+    }
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 40px 64px;
+  }
+  .page { max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
+  header { display: flex; gap: 16px; align-items: center; }
+  header svg { flex-shrink: 0; }
+  .eyebrow { font-size: 0.95rem; font-weight: 700; color: var(--accent); margin: 0; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.2rem); line-height: 1.2; margin: 2px 0 0; text-wrap: balance; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 6px 0 0; }
+  h2 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 8px; text-wrap: balance; }
+  p, ul, ol { margin: 0 0 12px; }
+  ul, ol { padding-left: 1.25rem; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  section { min-width: 0; }
+  .notice { border: 1px solid var(--accent); border-radius: 10px; padding: 16px 18px; }
+  .notice p:last-child { margin-bottom: 0; }
+  .gujarati { background: var(--surface); border-radius: 10px; padding: 18px 20px; font-family: var(--font-gu); line-height: 1.85; }
+  .gujarati ul { margin-bottom: 0; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--surface); font-weight: 600; }
+  code { font-size: 0.88em; background: var(--surface); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .contact { border-top: 1px solid var(--line); padding-top: 24px; }
+  footer { color: var(--muted); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <svg width="56" height="56" viewBox="0 0 1024 1024" aria-hidden="true">
+      <rect width="1024" height="1024" rx="220" fill="#C2591A"></rect>
+      <rect x="196" y="196" width="632" height="632" rx="92" fill="#FAF3E6"></rect>
+      <path d="M288 218 H656 L632 642 L218 619 V288 A70 70 0 0 1 288 218 Z" fill="#0F4C5C"></path>
+      <path d="M640 488 L806 473 V657 L632 642 Z" fill="#E9B44C"></path>
+      <path d="M632 642 L612 806 M632 642 L806 657 M640 488 L806 473 M400 630 L390 806" fill="none" stroke="#0F4C5C" stroke-width="26"></path>
+    </svg>
+    <div>
+      <p class="eyebrow">Gujarat Bhulekh (ગુજરાત ભૂલેખ)</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective 2 January 2027 · Android app <code>com.gujaratbhulekh.app</code></p>
+    </div>
+  </header>
+
+  <div class="notice">
+    <p><strong>This is not a government app.</strong> Gujarat Bhulekh, listed on Google Play as “Gujarat Bhulekh: 7/12 &amp; Jantri”, is an independent app. It is not made by, endorsed by or connected to the Government of Gujarat or its Revenue Department. The records it shows come from public government websites such as <a href="https://anyror.gujarat.gov.in/" rel="noopener">anyror.gujarat.gov.in</a>, <a href="https://e-milkat.gujarat.gov.in/" rel="noopener">e-milkat.gujarat.gov.in</a> and <a href="https://garvi.gujarat.gov.in/" rel="noopener">garvi.gujarat.gov.in</a>.</p>
+  </div>
+
+  <section class="gujarati" lang="gu">
+    <h2>ટૂંકમાં (ગુજરાતીમાં)</h2>
+    <ul>
+      <li>આ એક સ્વતંત્ર એપ છે, સરકારી એપ નથી. ગુજરાત સરકાર સાથે તેનો કોઈ સંબંધ નથી.</li>
+      <li>તમે જે શોધો છો (જિલ્લો, તાલુકો, ગામ, નંબર કે નામ) તે તમારા ફોનમાંથી સીધું સરકારી વેબસાઇટને જાય છે. ડેવલપરનું કોઈ સર્વર નથી, એટલે ડેવલપર તે જોતા નથી.</li>
+      <li>કોડનું ચિત્ર સરકારી વેબસાઇટનું છે. કોડ તમે જાતે લખો છો; એપ તેને વાંચતી નથી કે જાતે ભરતી નથી.</li>
+      <li>તમારા ફોનમાં ભાષા, જિલ્લો, છેલ્લી પસંદ કરેલી જગ્યા, સાચવેલા અને હમણાં જોયેલા નંબર રહે છે. શોધેલું નામ, ખુલેલો રેકર્ડ કે મહેસૂલી કેસ સચવાતા નથી.</li>
+      <li>PDF એપની કામચલાઉ જગ્યામાં બને છે. તમે “PDF સાચવો” કે “શેર કરો” દબાવો તો જ તે બહાર જાય છે. PDFમાં જમીનધારકનાં નામ હોઈ શકે, એટલે કોને મોકલો છો તે ધ્યાનમાં રાખો.</li>
+      <li>એપમાં Google AdMobની જાહેરાતો છે. તે માટે Google તમારા ફોનનું જાહેરાત ID, IP સરનામું અને ફોનની માહિતી લઈ શકે છે.</li>
+      <li>ક્યારેક Google Play એપને રેટિંગ આપવાની પોતાની શીટ બતાવી શકે છે. તમે રેટિંગ આપ્યું કે નહીં તે એપને ખબર પડતી નથી.</li>
+      <li>એપ લોકેશન, સંપર્ક, ફોટા, કેમેરા, માઇક્રોફોન, SMS કે ફોન કૉલ વાપરતી નથી.</li>
+      <li>બધું કાઢી નાખવા એપનો ડેટા સાફ કરો અથવા એપ કાઢી નાખો.</li>
+      <li>પ્રશ્ન હોય તો Google Play પર આ એપના પેજ પર આપેલા ડેવલપર સંપર્કનો ઉપયોગ કરો.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>1. In short</h2>
+    <ul>
+      <li>The developer runs no server. What you look up goes from your phone straight to the government website. The developer never receives it.</li>
+      <li>There are no accounts, logins or payments in the app.</li>
+      <li>The app does not save a name you search, or the records it shows you.</li>
+      <li>Saved and recent searches stay on your phone. They hold place names and numbers, never the name of a landowner unless you type one into a label or note yourself.</li>
+      <li>The app shows ads from Google AdMob, and Google collects some device data to show them.</li>
+      <li>The app does not ask for your location, contacts, photos, camera, microphone, SMS or phone calls.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. What you look up, and where it goes</h2>
+    <p>To show a record or a rate list, the app connects over a secure (HTTPS) connection directly to the government website for it, and sends only what that search needs:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">What you look up</th><th scope="col">Website</th><th scope="col">What is sent</th></tr></thead>
+        <tbody>
+          <tr><td>Village land records (7/12, 8A, VF-6 and others)</td><td><code>anyror.gujarat.gov.in</code></td><td>District, taluka, village, and the survey, khata or entry number, month, or owner’s name you enter; the security code you type</td></tr>
+          <tr><td>City property records</td><td><code>e-milkat.gujarat.gov.in</code></td><td>District, City Survey office, ward, and the number, month, UPIN or owner’s name you enter; the security code you type</td></tr>
+          <tr><td>Revenue court cases</td><td><code>ircms.gujarat.gov.in</code></td><td>District, office or village, and the survey number, case number, or court and date you choose; the security code you type</td></tr>
+          <tr><td>Jantri rate of a survey number or plot</td><td><code>garvi.gujarat.gov.in</code></td><td>District, taluka, village or area, type of property, and the survey or plot number you choose</td></tr>
+          <tr><td>Jantri rate lists and the 2023 resolution (PDF)</td><td><code>garvi.gujarat.gov.in</code></td><td>Only the request for that file. Finding the page of your village happens on your phone</td></tr>
+          <tr><td>Government guides (PDF)</td><td><code>anyror.gujarat.gov.in</code></td><td>Only the request for that file</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Stamp duty, today’s jantri value and land area are worked out on your phone. The amounts you type are not sent anywhere.</p>
+    <ul>
+      <li><strong>Security code:</strong> the government website asks for a code before it shows a record or a case. The app shows you the website’s own picture and you type the code yourself. The app does not read, guess or fill in the code.</li>
+      <li><strong>A name you search</strong> is sent only to that government website. It is not kept on your phone.</li>
+      <li><strong>What the websites see:</strong> like any website you visit, they receive your phone’s IP address, the time, and general details about the phone and app. They set a cookie that keeps the steps of one search together.</li>
+      <li><strong>Links in a record:</strong> when you tap one, the app asks the same government website for what is behind it, as the website’s own page would.</li>
+      <li><strong>The website’s own page:</strong> the app draws a record itself from the website’s answer. You can also open that answer in the app as the website designed it. That page may load its own pictures and styles from the website.</li>
+    </ul>
+    <p>These websites belong to the government, and their own terms and privacy practices apply to what they receive.</p>
+  </section>
+
+  <section>
+    <h2>3. The records the app shows</h2>
+    <p>Land records and revenue cases are published by the government websites and can contain the names of landowners and other people. The app shows a record or a case when you ask for it and keeps it in memory only while it is open. The developer does not collect these records or build a database from them, and cannot change them. Please use them lawfully and respect the privacy of the people named in them.</p>
+  </section>
+
+  <section>
+    <h2>4. What is kept on your phone</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">How long</th></tr></thead>
+        <tbody>
+          <tr><td>Language, your district and the vigha size you chose, and the last place you searched</td><td>Until you change them or clear the app’s data</td></tr>
+          <tr><td>Records you saved: kind of record, place, number, date, and the label and note you write</td><td>Until you remove them</td></tr>
+          <tr><td>Recent searches: kind of record, place, number and date of the last 30</td><td>Until you clear the list, or newer ones replace them</td></tr>
+          <tr><td>For the rating request (section 7): how many times you opened a record or PDF and on which days, and when Google Play was last asked</td><td>Until you clear the app’s data</td></tr>
+          <tr><td>Rate lists and guides you opened (public PDFs), in the app’s cache</td><td>Until Android clears the cache, or you do</td></tr>
+          <tr><td>Cookies of the government websites</td><td>Until the website replaces them, or you clear the app’s data</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Revenue cases you look up are not kept. None of the above is sent to the developer. The app has switched off Android’s app backup, so this data is not copied to a cloud backup of the app.</p>
+  </section>
+
+  <section>
+    <h2>5. PDFs of records</h2>
+    <p>The PDF of a record is made on your phone from the record the app is showing you. If the website sends a record as a PDF, the app shows that file. Both can contain landowners’ names.</p>
+    <ul>
+      <li>The app keeps at most one such PDF in its private cache. It is deleted when the next one is made or when the app next starts.</li>
+      <li>A PDF leaves the app only when you tap <strong>Share</strong> and choose where to send it, or tap <strong>Save PDF</strong> (Android 10 and newer), which puts a copy in the <code>Download/Gujarat Bhulekh</code> folder.</li>
+      <li>The app cannot delete copies that you saved or sent. Delete those yourself.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Advertising (Google AdMob)</h2>
+    <p>The app is free and shows ads through Google AdMob, a service of Google LLC. To show, measure and personalise ads and to prevent fraud, Google’s ads software in the app may collect:</p>
+    <ul>
+      <li>your device’s advertising ID,</li>
+      <li>your IP address, and from it your approximate location,</li>
+      <li>device and app information, such as phone model, Android version and language,</li>
+      <li>how you interact with ads, and diagnostic data such as crash and performance information.</li>
+    </ul>
+    <p>The app does not give your searches, saved records or notes to Google’s ads software. Google handles the data above under its own policy. See <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
+    <p><strong>Your choices:</strong> on most Android phones you can reset or delete your advertising ID under <strong>Settings → Google → Ads</strong> (on some phones, <strong>Settings → Privacy → Ads</strong>). You will still see ads, but they will not be based on your interests.</p>
+  </section>
+
+  <section>
+    <h2>7. Rating the app on Google Play</h2>
+    <p>After you have used the app on at least two days, it may ask Google Play to show its rating sheet. Google Play decides whether to show it, and what you enter there goes to Google and is public like any Play review. The app is not told whether you rated it or what you wrote. Nothing in the app depends on it.</p>
+  </section>
+
+  <section>
+    <h2>8. Websites that open in your browser</h2>
+    <p>Other government services open in your phone’s browser: iORA, market value and deed search on GARVI, stamp duty payment, the Stamps &amp; Registration Department, the land survey office, the Farmer Registry and CPGRAMS. Anything you type or pay there goes to that website under its own policy. The app does not see it.</p>
+  </section>
+
+  <section>
+    <h2>9. How to delete everything</h2>
+    <ul>
+      <li><strong>One saved record:</strong> open Saved and remove it.</li>
+      <li><strong>Recent searches:</strong> open the list of recent records and tap “Clear the list”.</li>
+      <li><strong>Everything at once:</strong> in Android’s own settings, open the app’s storage page and clear its data, or uninstall the app.</li>
+      <li><strong>PDFs you saved:</strong> delete them from the <code>Download/Gujarat Bhulekh</code> folder.</li>
+    </ul>
+    <p>The developer holds none of your data, so there is nothing to ask the developer to delete. The developer does not sell, rent or share personal information.</p>
+  </section>
+
+  <section>
+    <h2>10. Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          <tr><td>Internet, and network state</td><td>To load records and rate lists from the government websites, and to show ads</td></tr>
+          <tr><td>Advertising ID and ad services</td><td>Used by Google AdMob to show and measure ads (section 6)</td></tr>
+          <tr><td>Wake lock, foreground service, download without notification</td><td>Added by Google’s ads software and the file library. They do not open your personal data</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Android does not ask you to approve any of these. The app does not ask for location or storage permission.</p>
+  </section>
+
+  <section>
+    <h2>11. Children</h2>
+    <p>The app is for adults who deal with land records. It is not made for children, and the developer does not knowingly collect information from children.</p>
+  </section>
+
+  <section>
+    <h2>12. Changes</h2>
+    <p>If the app starts to handle data differently, this page and its date will be updated before or together with that version of the app.</p>
+  </section>
+
+  <section class="contact">
+    <h2>13. Contact</h2>
+    <p>For questions about this policy, use the developer contact on this app’s Google Play page.</p>
+    <p>For mistakes in a land record itself, contact the e-Dhara centre of your taluka or your City Survey office, because the developer cannot change government records.</p>
+  </section>
+
+  <footer>Gujarat Bhulekh · Privacy Policy · Effective 2 January 2027</footer>
+</div>
+</body>
+</html>
